@@ -1,5 +1,10 @@
 # certifieddata-decision-ledger-examples
 
+## Direction: open adoption and conformance
+
+Decision evidence is complementary to payment and delivery evidence. Roadmap: demonstrate how a developer or agent can link a decision record to an authorized operation, verify the signatures and artifact references independently, and distinguish simulated from production evidence. Keep the existing sample commands and semantics.
+
+
 Public, runnable examples for the **CertifiedData Decision Ledger** — sign real AI decisions with Ed25519, verify them anywhere, and integrate the ledger into your own pipelines.
 
 > The Decision Ledger is one of three CertifiedData pillars. Decisions, agent-commerce receipts, and certified datasets share a single Ed25519 signing root. Verification is independent of CertifiedData's systems — the public key is published at
